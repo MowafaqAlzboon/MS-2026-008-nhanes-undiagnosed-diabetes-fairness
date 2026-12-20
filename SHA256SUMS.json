@@ -1,0 +1,23 @@
+{
+ "LICENSE": "d0bec7f053a699092952618ba49b06af9d8f383252081996725aa58f4e46e55a",
+ "README.md": "17d09f60007e179553a29e57608ca2a4659ac97e479b03b196cdf0660fb4cd0b",
+ "code/nhanes_power/confirm.py": "0202f59525e11d4f15ce3190ebcad6a1ca0750715ffefe3af401486bbe224147",
+ "code/nhanes_power/fpr_explore.py": "e80f05af5162c3b0a82a594febf03c715bb5c826280c51cdee05675e1ad4ebcb",
+ "code/nhanes_power/power.py": "79234b6ed64cc9ebd83b3c94a7e3f7fc7bb043ceb46e2220ba9e0c802ec4d64d",
+ "code/nhanes_power/revision.py": "858dce4026c2337bb45f772e248534124892a1b02641f409caf1e5aadd4c71f8",
+ "code/survey_codes_table.py": "63a82932cba224d5694d051cf9d8cb384914bd1bf6a8657898a7ad152ee6d2af",
+ "results/tables/T10_sensitivity_analyses.csv": "254e392c30cc0e48ff9cb597145c2d2fdf3f410ccca4af09b132787cab65ea08",
+ "results/tables/T11_group_detection_errors_and_workload.csv": "cef58f3412665e95d7d8e36a967ea85725325ad0f8288b8ef54223df444dde50",
+ "results/tables/T12_gap_reductions_with_intervals.csv": "5023446b1bb92a65d87c080584c435c87590e492fcd7f6664b58c868abac8db2",
+ "results/tables/T13_discrimination_and_calibration.csv": "d44dbc51afa3f153d22b4115c19b3346d9dc2933e8f664919f1123bad5fb8baa",
+ "results/tables/T14_hypotheses_1000_replicates_and_monte_carlo_error.csv": "8d8b59ad4b3fec9bdcde3853d51cd5f51f00621dfd14a8bf24b5c48d7159153e",
+ "results/tables/T1_cohort_by_partition_and_income.csv": "5b49249a85e454ffc7691f7ee27dbb8654eec3ffdce3a4b8478f3ef06740c466",
+ "results/tables/T2_cohort_by_cycle.csv": "4f399327a4e2d6e5c9b6addf34cc8f4a5c8800dc637927e42be9c09b5ab4dc07",
+ "results/tables/T3_sensitivity_by_income_before_after_mitigation.csv": "912d3304e999b66f1ff1046dcda9985e28de000ed52706fb9f9cc24603a30d83",
+ "results/tables/T4_hypotheses_estimates_and_intervals.csv": "e43a9a9a6b2fe9a97c70a208dc87db0046a8157e856e28e6e1b1be26c27adae2",
+ "results/tables/T5_H2_equivalence_decision.csv": "934f6e540e485bbb6479c4410000c58890a42f02e400593e8872e751e92973f4",
+ "results/tables/T6_income_gaps_and_gap_reductions.csv": "01b8bd24a22142af51d537dd3335c8bedc6b93e96b7cbaf4141bd7df1b00b10c",
+ "results/tables/T7_heterogeneity_between_partitions.csv": "bdbdf674660e2a84d961eb65beb22be18ef58b46b5558f38d0ea76ede3d7ab44",
+ "results/tables/T8_design_and_weighted_prevalence.csv": "eafa19c9d1933c329f8b5ab5bdb1bd26b233c5fb139effddfc7ef910e0392f63",
+ "results/tables/T9_spread_over_ten_seeds.csv": "c5b3db113142712f11b6207698a18f2f5b879a4d66b3fc15771d4f987b4c2402"
+}
